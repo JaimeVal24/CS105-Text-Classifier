@@ -40,7 +40,7 @@ This project utilizes the Yelp Open Dataset to perform two main tasks:
 * Matplotlib & Seaborn
 * Jupyter Notebook
 
-## 🚀 How to Run
+## How to Run
 1.  **Clone the repository:**
     ```bash
     git clone [https://github.com/YOUR-USERNAME/CS105-Yelp-Classifier.git](https://github.com/YOUR-USERNAME/CS105-Yelp-Classifier.git)
