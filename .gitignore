@@ -1,0 +1,11 @@
+# Ignore dataset files
+*.json
+*.csv
+data/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
